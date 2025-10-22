@@ -1,0 +1,15 @@
+{
+   "port": 3000,
+   "production": {
+      "clientId": "Ov23lip2neN6Jn4zu8tg",
+      "clientSecret": "635f3f139ce747e784f44d94560834e7693343fa",
+      "authenticationURL": "http://129.80.106.196:3000/authenticate",
+      "redirectURL": "https://profbrickz.github.io/dev-insights/"
+   },
+   "dev": {
+      "clientId": "Ov23li0dMcFk9ugsMljs",
+      "clientSecret": "e9164f617d0c305dcc17a51dde2ffc5c378b769e",
+      "authenticationURL": "http://129.80.106.196:3000/authenticate/dev",
+      "redirectURL": "http://127.0.0.1:5500/dev-insights/"
+   }
+}
